@@ -1,0 +1,3 @@
+[submodule "resources/[qbx]/qbx_core"]
+	path = resources/[qbx]/qbx_core
+	url = https://github.com/Qbox-project/qbx_core.git

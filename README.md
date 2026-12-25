@@ -1,18 +1,27 @@
 # Nexus RP
 
-Nexus RP is a custom FiveM roleplay server built on the open-source [Qbox framework](https://github.com/Qbox-project).
+Nexus RP is a custom FiveM roleplay server project built on the open-source [Qbox framework](https://github.com/Qbox-project).
 
-## Repository contents
-- `resources/[nexus]/nexus_identity`: Nexus-branded starter resource.
-- `docs/INSTALL.md`: official Qbox setup notes.
+## Included in this repository
 
-This is a starter customization repository, not a copy of Qbox or a ready-to-run hosted server. It does not include Rockstar game files, FXServer artifacts, or a Cfx.re registration key.
+- `resources/[qbx]/qbx_core`: Qbox core, pinned as a Git submodule to an upstream commit.
+- `resources/[nexus]/nexus_identity`: a small Nexus-branded starter resource.
+- `docs/INSTALL.md`: setup and deployment instructions.
+- `.gitmodules`: upstream Qbox source mapping.
+
+## Important: this is not a complete server download
+
+Qbox is a framework for FiveM, not a standalone game. The `qbx_core` submodule is the core resource only. A playable Qbox server also needs the matching dependencies and supporting resources. The supported route is the official Qbox txAdmin recipe, which downloads and configures the full resource set.
+
+This repository does not include GTA V, FiveM server artifacts, a Cfx.re key, database credentials, or a running host. Those must be supplied and configured by the server owner.
 
 ## Requirements
-- Legitimate GTA V PC installation for each FiveM player.
-- FXServer artifacts and Cfx.re server registration key.
-- MariaDB 10.9+ (Qbox recommends MariaDB 12.3 LTS).
+
+- GTA V for PC and the FiveM client for each PC player.
+- FXServer artifacts and a Cfx.re server registration key.
+- MariaDB 10.9 or newer (Qbox recommends MariaDB 12.3 LTS).
 - txAdmin.
 
-## Current status
-Starter resource and setup documentation committed. Server installation, startup, and in-game testing have not yet been performed.
+## Status
+
+Qbox core source is linked and pinned; Nexus starter resource and installation docs are committed. The server has not yet been installed, started, or tested.
